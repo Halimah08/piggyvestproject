@@ -1,0 +1,356 @@
+*{ margin: 0;
+padding: 0;
+box-sizing: border-box; }
+.buttonnav{margin-left: 30%;}
+main{ background-color: #f2f7f8;
+padding: 160px 0;
+padding-bottom: 0; }
+.container{ padding:155px 50px;
+margin-top: -70px ;}
+.report{ gap: 5px;}
+.piggy{font-size: 20px;}
+.reporttt{ animation: reporttt 6s linear infinite;
+transform-origin: 50% 50%; }
+@keyframes reporttt { to {
+transform: rotate(360deg); } }
+.iphonebox:hover{background-color: black;
+    animation-name: iphone;
+    transform: translatey(-5px);}    
+.androidbox:hover{background-color: black;
+    animation-name: android;
+    transform: translatey(-5px);}
+.dance{ animation: boxes 3s ease-in-out infinite;}
+.imageside{ top: -400px;
+right: 2%;}
+.dance:hover{ animation-play-state: paused; }
+@keyframes boxes { 0%, 100%{
+transform: translateY(0); }
+50%{ transform: translateY(-15px); } }
+.imagebox1{ left: 50%;
+top: -350px; }
+.imagebox2{ top: -370px;
+left: 84%; }
+.imagebox3{ top: -220px;
+left:50% ; }
+.imagebox4{ top: -180px;
+left: 85%; }
+.imagebox5{ top: -68px;
+left: 50%; }
+.imagebox6{ top: 10px;
+left: 85% ; }
+.locksection{ background-color: #f2f7f8; }
+.lockk{padding-left: 70px;}
+.section3{ background-color: #f2f7f8;
+padding: 60px 0; }
+.text{font-size: 50px;}
+.textt{font-size: 20px;}
+.colorbox{ gap: 20px 50px;
+margin-top: 40px;
+display: grid;
+grid-template-columns: repeat(2, 1fr);}
+.bluebox, .deepbox, .greenbox, .pinkbox, .blackbox, .orangebox{ background-color: white ;
+color:#003399;
+padding: 200px 30px ;
+width: 400px;
+cursor: pointer;
+box-shadow: 0 10px 20px #f2f7f8;
+overflow: hidden; }
+.auto,.savings,.goal,.naira,.dollar,.house{ top: 20px;
+left: 40px;
+margin-top: 10px;
+font-size: 2rem; }
+.bluebox:hover{ background-color: #0f60d6;
+color: white; }
+.bluebox:hover .arrow{ filter: brightness(0) invert(1); }
+.build,.money,.reach,.savetext,.growmoney,.planfor{ color: black;
+top: 20%;}
+.bluebox:hover p{ color: white; }
+.bluearrow,.pinkarrow,.blackarrow,.deeparrow,.greenarrow,.blackarrow,.orangearrow{ top: 80%;
+color: #003399;}
+.bluebox:hover .bluearrow {filter: brightness(0) invert(1); }
+.deepbox:hover .deeparrow {filter: brightness(0) invert(1); }
+.pinkbox:hover .pinkarrow {filter: brightness(0) invert(1); }
+.greenbox:hover .greenarrow {filter: brightness(0) invert(1); }
+.blackbox:hover .blackarrow {filter: brightness(0) invert(1); }
+.orangebox:hover .orangearrow {filter: brightness(0) invert(1); }
+.phone1,.phone2,.phone3,.phone4,.phone5,.phone6{ bottom: 0;
+right: -150px;
+transform: translateX(0);
+opacity: 0;
+transition: right 0.6s ease, opacity 0.6s ease; }
+.bluebox:hover .phone1{ right: 20px;
+opacity: 1; }
+.deepbox{ color: #3296ff;}
+.deepbox:hover{ background-color: #3296ff;
+color: white;}
+.deepbox:hover p { color: white;}
+.deepbox:hover .deeparrow{ filter: brightness(0) invert(1); }
+.deeparrow{ top: 80%;
+color: #3296ff;}
+.deepbox:hover .phone2{ right: 20px;
+opacity: 1;}
+.greenbox{ color: #069b40; }
+.greenbox:hover{background-color: #069b40;
+color: white;}
+.greenbox:hover p{ color: white;}
+.greenarrow{top: 80%;
+color: #069b40;}
+.greenbox:hover .greenarrow{filter: brightness(0) invert(1);}
+.greenbox:hover .phone3{right: 20px;
+opacity: 1;}
+.pinkbox{ color: #e5288e; }
+.pinkbox:hover{background-color: #e5288e ;
+color: white;}
+.pinkbox:hover p{color: white;}
+.pinkarrow{top: 80%;
+color: #e5288e;}
+.pinkbox:hover .pinkarrow{filter: brightness(0) invert(1);}
+.pinkbox:hover .phone4{right: 20px;
+opacity: 1;}
+.blackbox{ color: #0c1825; }
+.blackbox:hover{background-color: #0c1825 ;
+color: white;}
+.blackbox:hover p{color: white;}
+.blackarrow{top: 80%;
+color: #0c1825;}
+.blackbox:hover .blackarrow{filter: brightness(0) invert(1);}
+.blackbox:hover .phone5{right: 20px;
+opacity: 1;}
+.orangebox{ color: #eb713d; }
+.orangebox:hover{background-color:#eb713d;
+color: white;}
+.orangebox:hover p{color: white;}
+.orangearrow{top: 80%;
+color: #eb713d;}
+.orangebox:hover .orangearrow{filter: brightness(0) invert(1);}
+.orangebox:hover .phone6{right: 20px;
+opacity: 1;}
+.section4{background-color: white;
+padding: 150px;
+display: flex;
+flex-direction: column;
+text-align: center;}
+.bigbox1{background-color: #7913e5;
+padding: 200px 10px;
+display: flex;
+flex-direction: column;
+justify-content: flex-start;
+width: 100%;
+max-width: 1100px;
+color: white;
+text-align: left;
+padding-top: 40px;}
+.bigphone{top: 20%;}
+.investse,.learnup {font-size: 20px;}
+.purpletext{ top: 80%;}
+.purplephone{left: 55%;
+    bottom: 0;}
+.sectdown{padding-top: 10px;
+    background-color:  #f2f7f8;
+    padding: 300px;}
+.downmeet{left: 30%;
+top: 10%;
+font-size: 45px;}
+.downtext{  text-align: center;
+    top: 17%;
+    left: 27%;
+    font-size: 22px;}
+.sectpic{ padding-top: 0%;
+    background-color: #f2f7f8;}
+.youtube{ padding-top: 5%;}
+.halfphone{margin-left: 10%;
+margin-top: -5%;}
+.jointext{padding-left: 5%;
+padding-top: 10%;}
+.buttoni:hover{transform: translatey(-5px);}
+.buttona:hover{transform: translatey(-5px);}
+.sectionas{background-color: #f2f7f8;
+    padding-top: 10%;
+background: linear-gradient(to bottom, #f2f7f8,#fff);}
+.gridimg{gap: 50px;
+flex-wrap: wrap;}    
+footer{padding: 80px 16px 15px;
+    background-color: #fff;}
+.image-container{  margin-left: 12%;
+    display: flex;
+    align-items: center;
+    max-width: 173px;
+    flex-direction: column;
+    gap: 25px;}
+.product{ margin-left: 8%;}
+.list1,.list2,.list3{margin-top: -5%;}    
+.same{  color: #3d4f60;}    
+ .same:hover{color: #3084d6;}       
+.company{margin-left: -30px;}
+.legal{margin-left: -50px;}
+.socialicons{display: flex;
+gap: 20px;
+margin-left: 33%;}
+.tesmot{font-size: 15px;}
+.victoria{margin-left: 25%;
+    font-size: 15px;}
+.contact{margin-left: 35%;
+    margin-top: 20px;}
+.number{margin-left: 45%;}
+hr{margin-left: 7%;
+      margin-right: 5%;}
+.piggylast{margin-left: 7%;}
+.piggydate{margin-left: 7%;
+margin-top: 3%;}
+.icon:hover{ transform: translatey(-5px);}
+@media screen and (min-width: 2560px){
+   .container-fluid{width: 54%;}
+     .lockk{padding-left: 649px;}
+     .colorbox{display: grid;
+    grid-template-columns: 1fr 1fr 1fr;}
+    .downmeet{left: 38%;}
+    .downtext{left: 36%;}
+    .youtubevideo{margin-left: 30%;}
+    .halfphone{margin-left: 28%;}
+    .jointext{padding-top: 0;}
+    .victoria{margin-left: 31%;}
+    .tesmot{margin-left: 14%;}}
+@media screen and (max-width:1024px){
+    .youtubevideo{width: 600px;}
+    .socialicons{margin-left: 11%;}
+    .contactt{margin-left: -29%;}
+    .numberr{margin-left: 33%;}
+    .tesmot,.victoria{font-size: 11px;}
+     .purplephone{width: 311px;}
+    .imagebox6{top: -51px;}}
+@media screen and (max-width: 768px){
+    .text{font-size: 43px;}
+    nav{width: 100%;}
+    .report{margin-top: -101px;
+        margin-left: 115px;}
+    .better{margin-left: 141px;
+    margin-top: -35px;}
+    .piggy{margin-left: 133px;}   
+    .buttons{margin-left: 114px;} 
+    .boxes{margin-top: 70%;}
+    .imageside{left: 20%;
+    width: 60%;}
+    .imagebox1{left: 8%;}
+    .imagebox2{left: 64%;}
+    .imagebox3{top: -240px;
+    left: 10%;}
+    .imagebox4{left: 58%;
+    top: -210px;}
+    .imagebox5{left: 8%;
+    top: -125px;}
+    .imagebox6{top: -60px;
+    left: 58%;}
+    .lock{margin-top: -42%;
+    margin-left: 200px;}
+    .lockpart{margin-left: -260px;}
+    .locksecurity{margin-left: 88px;}
+    .lockpiggy{margin-top: 51px;
+    margin-left: -35px;}
+    .arrowpiggy{margin-left: 20%;}
+    .colorbox{display: grid;
+    grid-template-columns: 1fr;}
+    .purplephone{width: 172px;
+    top: 49%;
+left: 20%;}
+    .bigbox1{padding: 305px 10px;}
+    .earnup{margin-top: -259px;}
+    .downmeet{left: 11%;}
+    .downtext{left: 4%;}
+    .youtubevideo{margin-left: -125%;}
+    .halfphone{width: 36%;}
+    .join{margin-left: -25px;}
+    .buttoni{margin-left: -22px;}
+    .gridimg{margin-left: 0px;
+        gap: 40px;}
+        .im1,.im2,.im3,.im4,.im5{width: 80px;}
+        .im6{width: 10px;}
+        .image-container{margin-left: 3%;}
+        .tesmot,.victoria{font-size: 11px;}} 
+@media (max-width: 425px){
+    .mainn{background-color: #f2f7f8;
+    margin: 0;}
+    .sectdown{padding: 0;}
+    .youtubevideo{width: 300px;
+        margin-left: 33px;
+        height: 312px;
+        margin-top: 101px;}
+    .bigbox1{width: 90vw;}
+    .downmeet{left: 3%;
+    font-size: 29px;}
+    .downtext{font-size: 12px;}
+    .purplephone{width: 201px;}
+    .earnup{font-size: 30px;}
+    .bigbox{width: 100vw;
+    min-height: 100vh;
+padding: 20px;}
+.section4{padding: 44px;}
+.fott{display: flex;
+     flex-direction: column;}
+.company,.legal{margin-left: 31px;}
+.socialicons{margin-left: 4%;}
+ .sectpic{ flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+    gap: 20px;
+width: 100vw;}
+.halfphone{width: 100%;
+max-width: 250px;}
+.piggy24{font-size: 7px;
+    display: flex;
+align-items: center;}
+.better{font-size: 21px;}
+.imageside{top: -190px;
+width: 83%;}
+.imagebox2{top: -137px;
+width: 150px;}
+.imagebox1{left: -4%;
+top: -174px;}
+.imagebox3{left: -4%;
+top: -75px;}
+.imagebox4{top: -38px;}
+.imagebox5{top: 6px;
+left: -4%;}
+.imagebox6{top: 55px;}
+.locksection{padding-top: 9%;}
+.locksecurity{font-size: 21px;
+display: flex;
+justify-items: center;
+margin-left: 63px;}
+.lock{display: flex;
+align-items: center;
+width: 50px;
+margin-top: -76%;
+margin-left: 140px;}
+.lockpiggy{font-size: 10px;
+margin-left: -15px;}
+.buttons{flex-direction: column;}
+.text{font-size: 20px;}.textt{font-size: 15px;}}
+@media (max-width:375px){
+    .imagebox1,.imagebox2,.imagebox3,.imagebox4,.imagebox5,.imagebox6{width: 130px;}
+    .imagebox6{top: 24px;}
+    .imagebox1{top: -159px;}
+    .imageside{top: -177px;}
+    .lockpiggy{font-size: 9px;
+    margin-left: 37px;}
+    .lock{margin-left: 85px;}
+    .textt{font-size: 13px;}
+    .purplephone{padding-top: 10px;}
+    .buttons{margin-left: 67px;
+    flex-direction: column;}}
+@media (max-width: 320px) {
+    .textt{font-size: 10px;}
+    .texxt{font-size: 13px;}
+    .investse{font-size: 16px;}
+    .imageside{width: 90%;
+    top: -128px;}
+    .imagebox1,.imagebox2,.imagebox3,.imagebox4,.imagebox5,.imagebox6{width: 90px;}
+    .imagebox6{top: 57px; left: 170px;}
+    .imagebox4{left: 170px;}
+    .imagebox2{left: 170px; top: -108px;}
+    .imagebox5{top: 30px;}
+    .imagebox3{top: -50px;}
+    .imagebox1{top: -110px;}
+    .piggy{font-size: 10px;}
+    .colorbox{padding-left: 10px;}
+    .build,.money,.reach,.savetext,.growmoney,.planfor{left: 10%;}
+    .bluearrow,.deeparrow,.pinkarrow,.greenarrow,.blackarrow,.orangearrow{left: 10%;}    }
